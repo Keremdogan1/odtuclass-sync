@@ -10,8 +10,10 @@
   "openAt": "2026-09-24T04:00:00.000Z",
   "dueAt": "2026-11-29T20:59:00.000Z",
   "closeAt": null,
-  "status": "todo",
-  "content": "HW-07 | Start: 2026-09-24T04:00:00.000Z | Due: 2026-11-29T20:59:00.000Z | Status: todo",
-  "contentHash": "087b61b1abf3c19dfc3220cd20e360cdc22facffb24e2f1c1d715a3d07e11aef",
-  "event": "created"
+  "status": "done",
+  "content": "HW-07 | Start: 2026-09-24T04:00:00.000Z | Due: 2026-11-29T20:59:00.000Z | Status: done",
+  "contentHash": "011286f437fa6bd7b715e68dbd1ea397c60e885451915f67c521d21c5ffe5edc",
+  "event": "updated",
+  "statusChanged": true,
+  "dueChanged": false
 }

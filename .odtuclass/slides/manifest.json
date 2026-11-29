@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T12:59:05.871Z",
+  "updatedAt": "2026-11-29T22:32:10.061Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -1039,6 +1039,13 @@
       "title": "Lab6_Python_solved.ipynb",
       "reason": "Not a PDF or convertible Office document",
       "evaluatedAt": "2026-11-27T23:57:02.912Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=97281": {
+      "courseCode": "PHYS105",
+      "title": "105-20261-MT2-exam places-ID sorted",
+      "filename": "105-20261-MT2-exam places-ID sorted.pdf",
+      "reason": "Gemini (gemini-3-flash-preview): This is an administrative document listing exam room assignments for Midterm 2, containing only student IDs and locations.",
+      "evaluatedAt": "2026-11-29T22:32:07.744Z"
     }
   }
 }
