@@ -2959,11 +2959,29 @@
       "openAt": "2026-09-24T04:00:00.000Z",
       "dueAt": "2026-12-06T20:59:00.000Z",
       "closeAt": null,
-      "status": "todo",
-      "content": "HW-08 | Start: 2026-09-24T04:00:00.000Z | Due: 2026-12-06T20:59:00.000Z | Status: todo",
-      "contentHash": "f8eb417770e881b099eebad90fe76df29ef9a0a51e6b6c314936e8e04c80d093",
+      "status": "in-progress",
+      "content": "HW-08 | Start: 2026-09-24T04:00:00.000Z | Due: 2026-12-06T20:59:00.000Z | Status: in-progress",
+      "contentHash": "cdb55641cd4a49b8af85448ad1cf038e61f3864d16f9f93bcf74ec7beede183f",
       "event": "created",
       "seenAt": "2026-11-29T22:30:46.367Z"
+    },
+    "announcement:5151:forum-6709": {
+      "id": "announcement:5151:forum-6709",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5151,
+      "courseName": "[BA 100 All Sections] Career Planning",
+      "moduleId": "forum-6709",
+      "moduleType": "forum",
+      "title": "BA100 – Week 9 Course Announcement",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=6709",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-11-30T20:51:20.930Z"
     }
   },
   "sections": {
