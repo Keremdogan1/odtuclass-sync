@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T20:51:06.172Z",
+  "updatedAt": "2026-12-01T08:51:17.993Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -657,6 +657,21 @@
       "filesize": 1441713,
       "reason": "Gemini (gemini-3-flash-preview): The document is a slide deck for Week 9b of the course, featuring slide numbering (e.g., 1 of 33), lecture topics such as Python scope and recursion, and is stored in a folder named 'Slides'.",
       "syncedAt": "2026-11-26T18:11:45.462Z"
+    },
+    "CENG111/Ceng111-2026--Week10a-Prelecture.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week10a-Prelecture.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week10a-Prelecture.pdf",
+      "filename": "Ceng111-2026--Week10a-Prelecture.pdf",
+      "formattedFilename": "2026 Week 10a Prelecture.pdf",
+      "weekKey": "10a",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week10a-Prelecture.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week10a-Prelecture.pdf?forcedownload=1",
+      "filesize": 942934,
+      "reason": "Rule-based evaluation: score=-24, slideScore=23, matchedPositives=[], matchedNegatives=[slide, slides, prelecture]",
+      "syncedAt": "2026-12-01T08:51:11.242Z"
     }
   },
   "evaluatedNonSlides": {
