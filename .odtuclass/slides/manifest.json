@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T08:51:17.993Z",
+  "updatedAt": "2026-12-01T14:12:57.440Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -672,6 +672,21 @@
       "filesize": 942934,
       "reason": "Rule-based evaluation: score=-24, slideScore=23, matchedPositives=[], matchedNegatives=[slide, slides, prelecture]",
       "syncedAt": "2026-12-01T08:51:11.242Z"
+    },
+    "CENG111/Ceng111-2026--Week10a.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week10a.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week10a.pdf",
+      "filename": "Ceng111-2026--Week10a.pdf",
+      "formattedFilename": "2026 Week 10a.pdf",
+      "weekKey": "10a",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week10a.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week10a.pdf?forcedownload=1",
+      "filesize": 776511,
+      "reason": "Gemini (gemini-3-flash-preview): The document is explicitly labeled as Week 10a slides, contains slide numbering (e.g., 1 of 17), and presents educational topics like recursion and algorithms in a bulleted presentation format.",
+      "syncedAt": "2026-12-01T14:12:50.649Z"
     }
   },
   "evaluatedNonSlides": {
@@ -1061,6 +1076,11 @@
       "filename": "105-20261-MT2-exam places-ID sorted.pdf",
       "reason": "Gemini (gemini-3-flash-preview): This is an administrative document listing exam room assignments for Midterm 2, containing only student IDs and locations.",
       "evaluatedAt": "2026-11-29T22:32:07.744Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/pluginfile.php/315532/mod_folder/content/0/Python/Lab7_Recursion_student.ipynb?forcedownload=1": {
+      "title": "Lab7_Recursion_student.ipynb",
+      "reason": "Not a PDF or convertible Office document",
+      "evaluatedAt": "2026-12-01T14:12:52.560Z"
     }
   }
 }

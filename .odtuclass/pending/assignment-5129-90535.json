@@ -11,8 +11,10 @@
   "title": "Lab Exam 2 (Preliminary)",
   "url": "https://odtuclass2026f.metu.edu.tr/mod/assign/view.php?id=90535",
   "openAt": "2026-11-21T21:00:00.000Z",
-  "dueAt": "2026-12-04T14:00:00.000Z",
+  "dueAt": "2026-12-04T20:59:00.000Z",
   "closeAt": null,
   "status": "todo",
-  "event": "created"
+  "event": "updated",
+  "statusChanged": false,
+  "dueChanged": true
 }
