@@ -1,0 +1,20 @@
+{
+  "id": "assignment:5083:pdf-ab5303c2",
+  "type": "assignment",
+  "courseId": 5083,
+  "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+  "sectionId": null,
+  "sectionName": null,
+  "sectionNumber": null,
+  "moduleId": "pdf-ab5303c2",
+  "moduleType": "pdf_assignment",
+  "title": "Math 119 2026-1 Recitation Week 10",
+  "url": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=100811",
+  "openAt": null,
+  "dueAt": null,
+  "closeAt": null,
+  "description": "MATH 119 Recitation Problems – Week 10 Fall 2026-2027\nQ1. Evaluate the following integrals.\n(a)\nZ 2\n−2\n|x2 − 1|dx (b)\nZ sin(√x)\n√x dx (c)\nZ\nsec4 x tan5 xdx\n(d)\nZ 2\n1\ne1/x\nx2 dx (e)\nZ √tan x sec4 x dx (f)\nZ π/3\nπ/4\nln(tan x)\ncos x sin x dx\nQ2. Evaluate the following integrals.\n(a)\nZ 1\ne√x dx (b)\nZ\ntan3 x sec xdx\n(c)\nZ cos(2x)\n5x dx (d)\nZ e\n1\n(ln x)2\nx3 dx\nQ3. Find\n2\tZ\n1\nx f (x) dx if f ′(x) is continuous for all x, f (1) = 4, f (2) = 3, and\n2\tZ\n1\nx2 f ′(x) dx = 119.\nQ4. Suppose that f is a function that has a continuous second derivative, and that satisfies f (0) = 4,\nf (1) = 3, f ′(0) = 5, f ′(1) = 7, f ′′(0) = 8, and f ′′(1) = 11. Show that:\n1\tZ\n0\nf (x) f ′′(x) dx ≤ 1\nQ5. Sketch the region enclosed by the given curves and find its area.\n(a) y = 1 + √x and y = 3 + x\n3\n(b) x = y2 − 4y and x = 2y − y2\n1",
+  "content": "MATH 119 Recitation Problems – Week 10 Fall 2026-2027\nQ1. Evaluate the following integrals.\n(a)\nZ 2\n−2\n|x2 − 1|dx (b)\nZ sin(√x)\n√x dx (c)\nZ\nsec4 x tan5 xdx\n(d)\nZ 2\n1\ne1/x\nx2 dx (e)\nZ √tan x sec4 x dx (f)\nZ π/3\nπ/4\nln(tan x)\ncos x sin x dx\nQ2. Evaluate the following integrals.\n(a)\nZ 1\ne√x dx (b)\nZ\ntan3 x sec xdx\n(c)\nZ cos(2x)\n5x dx (d)\nZ e\n1\n(ln x)2\nx3 dx\nQ3. Find\n2\tZ\n1\nx f (x) dx if f ′(x) is continuous for all x, f (1) = 4, f (2) = 3, and\n2\tZ\n1\nx2 f ′(x) dx = 119.\nQ4. Suppose that f is a function that has a continuous second derivative, and that satisfies f (0) = 4,\nf (1) = 3, f ′(0) = 5, f ′(1) = 7, f ′′(0) = 8, and f ′′(1) = 11. Show that:\n1\tZ\n0\nf (x) f ′′(x) dx ≤ 1\nQ5. Sketch the region enclosed by the given curves and find its area.\n(a) y = 1 + √x and y = 3 + x\n3\n(b) x = y2 − 4y and x = 2y − y2\n1",
+  "contentHash": "076c96c0c26d5794f1ec30759876026312632db753e44437ab40596056ae2230",
+  "event": "created"
+}

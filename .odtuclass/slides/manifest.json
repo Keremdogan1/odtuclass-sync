@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T14:12:57.440Z",
+  "updatedAt": "2026-12-02T13:43:44.219Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -687,6 +687,36 @@
       "filesize": 776511,
       "reason": "Gemini (gemini-3-flash-preview): The document is explicitly labeled as Week 10a slides, contains slide numbering (e.g., 1 of 17), and presents educational topics like recursion and algorithms in a bulleted presentation format.",
       "syncedAt": "2026-12-01T14:12:50.649Z"
+    },
+    "BIOL109/8 Gene expression regulation .pdf": {
+      "id": "slide:BIOL109:8 Gene expression regulation .pdf",
+      "courseId": 694,
+      "courseName": "[BIOL 109 Section 1] Introduction to Molecular Biology",
+      "courseCode": "BIOL109",
+      "title": "Gene Expression Regulation",
+      "filename": "8 Gene expression regulation .pdf",
+      "formattedFilename": "8. Gene expression regulation.pdf",
+      "weekKey": null,
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=100678",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/418678/mod_resource/content/1/8%20Gene%20expression%20regulation%20.pdf",
+      "filesize": 2102160,
+      "reason": "Gemini (gemini-3-flash-preview): The document contains numbered slides (1 of 45), bulleted educational content about gene expression regulation, and is structured as a lecture presentation for a specific course topic.",
+      "syncedAt": "2026-12-02T13:37:05.220Z"
+    },
+    "BIOL109/Genomics.pdf": {
+      "id": "slide:BIOL109:Genomics.pdf",
+      "courseId": 694,
+      "courseName": "[BIOL 109 Section 1] Introduction to Molecular Biology",
+      "courseCode": "BIOL109",
+      "title": "Genomics & NGS",
+      "filename": "Genomics.pdf",
+      "formattedFilename": "Genomics.pdf",
+      "weekKey": null,
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=100679",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/418679/mod_resource/content/1/Genomics.pptx",
+      "filesize": 2983574,
+      "reason": "Rule-based evaluation: score=0, slideScore=0, matchedPositives=[], matchedNegatives=[]",
+      "syncedAt": "2026-12-02T13:37:16.300Z"
     }
   },
   "evaluatedNonSlides": {
@@ -1081,6 +1111,34 @@
       "title": "Lab7_Recursion_student.ipynb",
       "reason": "Not a PDF or convertible Office document",
       "evaluatedAt": "2026-12-01T14:12:52.560Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=99836": {
+      "courseCode": "ENG101",
+      "title": "M. Atwood: Time Capsule Found on The Dead Planet (2009)",
+      "filename": "Time capsule found on the dead planet by Margaret Atwood.pdf",
+      "reason": "Gemini (gemini-3-flash-preview): The document is a primary reading text (a short story by Margaret Atwood) used as course material. It contains no student-assigned problems or exercises, nor is it formatted as a lecture slide deck or presentation.",
+      "evaluatedAt": "2026-12-02T13:37:27.662Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=99838": {
+      "courseCode": "ENG101",
+      "title": "E.M.Forster: The Machine Stops (1909)",
+      "filename": "The Machine Stops.pdf",
+      "reason": "Gemini (gemini-3-flash-preview): The document is a literary short story ('The Machine Stops' by E.M. Forster) provided as reading material for an English course. It contains no student-assigned problems or lecture slide formatting.",
+      "evaluatedAt": "2026-12-02T13:42:35.719Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=99880": {
+      "courseCode": "ENG101",
+      "title": "I.Asimov: The Last Question (1956)",
+      "filename": "The Last Question by Asimov.pdf",
+      "reason": "Gemini (gemini-3-flash-preview): The document is a literary short story by Isaac Asimov provided as reading material for an English course. It does not contain student exercises, problems, or lecture slides.",
+      "evaluatedAt": "2026-12-02T13:43:28.542Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=99967": {
+      "courseCode": "ENG101",
+      "title": "Asimov vs Atwood Activity",
+      "filename": "Atwood vs Asimov Worksheet.pdf",
+      "reason": "Rule-based evaluation: score=0, slideScore=0, matchedPositives=[], matchedNegatives=[]",
+      "evaluatedAt": "2026-12-02T13:43:37.264Z"
     }
   }
 }
