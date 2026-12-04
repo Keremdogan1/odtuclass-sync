@@ -3060,6 +3060,24 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-02T13:44:01.707Z"
+    },
+    "announcement:3015:forum-7133": {
+      "id": "announcement:3015:forum-7133",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 3015,
+      "courseName": "[CENG 100 Section 1] Computer Engineering Orientation",
+      "moduleId": "forum-7133",
+      "moduleType": "forum",
+      "title": "Lecture today",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=7133",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-04T10:10:29.075Z"
     }
   },
   "sections": {
