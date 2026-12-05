@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T05:58:08.354Z",
+  "updatedAt": "2026-12-05T16:51:25.355Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -1154,6 +1154,11 @@
       "filename": "Atwood vs Asimov Worksheet.pdf",
       "reason": "Rule-based evaluation: score=0, slideScore=0, matchedPositives=[], matchedNegatives=[]",
       "evaluatedAt": "2026-12-02T13:43:37.264Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/pluginfile.php/315532/mod_folder/content/0/Python/Lab7_Recursion.ipynb?forcedownload=1": {
+      "title": "Lab7_Recursion.ipynb",
+      "reason": "Not a PDF or convertible Office document",
+      "evaluatedAt": "2026-12-05T16:51:20.016Z"
     }
   }
 }
