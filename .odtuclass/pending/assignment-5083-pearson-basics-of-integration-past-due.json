@@ -1,0 +1,17 @@
+{
+  "id": "assignment:5083:pearson-basics-of-integration-past-due",
+  "type": "assignment",
+  "courseId": 5083,
+  "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+  "moduleId": "pearson-basics-of-integration-past-due",
+  "moduleType": "pearson",
+  "title": "Homework: Basics of integration\t\t\tpast due",
+  "url": "https://odtuclass2026f.metu.edu.tr/mod/lti/view.php?id=24039",
+  "openAt": null,
+  "dueAt": "2026-12-05T20:59:00.000Z",
+  "closeAt": null,
+  "status": "todo",
+  "content": "05/12/26 11:59pm Homework Basics of integration past due",
+  "contentHash": "a6106f89263a1bfd971e66c27769907d847bafc8356df73fe9c10fe0bd318b93",
+  "event": "created"
+}

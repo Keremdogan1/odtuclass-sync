@@ -1,0 +1,17 @@
+{
+  "id": "assignment:5083:pearson-evps-and-linearizations-past-due",
+  "type": "assignment",
+  "courseId": 5083,
+  "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+  "moduleId": "pearson-evps-and-linearizations-past-due",
+  "moduleType": "pearson",
+  "title": "Homework: EVPs and linearizations\t\t\tpast due",
+  "url": "https://odtuclass2026f.metu.edu.tr/mod/lti/view.php?id=24039",
+  "openAt": null,
+  "dueAt": "2026-12-05T20:59:00.000Z",
+  "closeAt": null,
+  "status": "todo",
+  "content": "05/12/26 11:59pm Homework EVPs and linearizations past due",
+  "contentHash": "6bfd6be1036f22669d7af30f9871afa6494d05284e18b816c2340d97bdb31768",
+  "event": "created"
+}

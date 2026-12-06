@@ -8,10 +8,12 @@
   "title": "Homework: EVPs and linearizations",
   "url": "https://odtuclass2026f.metu.edu.tr/mod/lti/view.php?id=24039",
   "openAt": null,
-  "dueAt": "2026-12-05T20:59:00.000Z",
+  "dueAt": "2611-12-05T20:59:00.000Z",
   "closeAt": null,
   "status": "todo",
-  "content": "05/12/26 11:59pm Homework EVPs and linearizations",
-  "contentHash": "0ab430b5de0fd54c55df984b71a1b60be782d0f3b34764764e3b5ca28827fc07",
-  "event": "created"
+  "content": "05/12/2611:59pm Homework EVPs and linearizations past due",
+  "contentHash": "f577ef727b93aa0e571f544dd3940a66e6740c9c43f95bb400b4b9f0b26f83e4",
+  "event": "updated",
+  "statusChanged": false,
+  "dueChanged": true
 }
