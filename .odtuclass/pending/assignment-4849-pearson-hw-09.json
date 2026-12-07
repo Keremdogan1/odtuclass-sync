@@ -1,0 +1,17 @@
+{
+  "id": "assignment:4849:pearson-hw-09",
+  "type": "assignment",
+  "courseId": 4849,
+  "courseName": "[PHYS 105 ALL SECTIONS] General Physics I",
+  "moduleId": "pearson-hw-09",
+  "moduleType": "pearson",
+  "title": "HW-09",
+  "url": "https://odtuclass2026f.metu.edu.tr/mod/lti/view.php?id=8699",
+  "openAt": "2026-09-24T04:00:00.000Z",
+  "dueAt": "2026-12-20T20:59:00.000Z",
+  "closeAt": null,
+  "status": "todo",
+  "content": "HW-09 | Start: 2026-09-24T04:00:00.000Z | Due: 2026-12-20T20:59:00.000Z | Status: todo",
+  "contentHash": "8613d703a93f582be09d0b194cf353c8c4ae8e940ce128c45496b279734a1b82",
+  "event": "created"
+}
