@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T21:25:30.479Z",
+  "updatedAt": "2026-12-08T09:46:54.546Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -732,6 +732,36 @@
       "filesize": 544816,
       "reason": "Gemini (gemini-3-flash-preview): The document is explicitly titled 'Prelecture' and 'Slides', follows a slide-by-slide layout (1 of 14), and contains teaching material on recursion and iteration for a specific course week.",
       "syncedAt": "2026-12-03T17:52:05.553Z"
+    },
+    "CENG111/Ceng111-2026--Week10b.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week10b.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week10b.pdf",
+      "filename": "Ceng111-2026--Week10b.pdf",
+      "formattedFilename": "2026 Week 10b.pdf",
+      "weekKey": "10b",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week10b.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week10b.pdf?forcedownload=1",
+      "filesize": 544816,
+      "reason": "Gemini (gemini-3-flash-preview): The document is explicitly labeled as Week 10b slides, contains slide credits, page numbering (1 of 14), and covers lecture topics like recursion and iteration for teaching purposes.",
+      "syncedAt": "2026-12-08T09:46:43.215Z"
+    },
+    "CENG111/Ceng111-2026--Week11a-Prelecture.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week11a-Prelecture.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week11a-Prelecture.pdf",
+      "filename": "Ceng111-2026--Week11a-Prelecture.pdf",
+      "formattedFilename": "2026 Week 11a Prelecture.pdf",
+      "weekKey": "11a",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week11a-Prelecture.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week11a-Prelecture.pdf?forcedownload=1",
+      "filesize": 1264280,
+      "reason": "Gemini (gemini-3-flash-preview): The document is explicitly titled as a 'Prelecture' slide deck for Week 11, contains slide numbering (e.g., '1 of 32'), and presents teaching content on programming concepts like recursion and iteration.",
+      "syncedAt": "2026-12-08T09:46:48.292Z"
     }
   },
   "evaluatedNonSlides": {

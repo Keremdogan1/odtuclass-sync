@@ -3240,6 +3240,24 @@
       "contentHash": "8613d703a93f582be09d0b194cf353c8c4ae8e940ce128c45496b279734a1b82",
       "event": "created",
       "seenAt": "2026-12-07T06:05:18.118Z"
+    },
+    "announcement:5129:forum-7552": {
+      "id": "announcement:5129:forum-7552",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-7552",
+      "moduleType": "forum",
+      "title": "Lab Exam Makeup & Lab Attendance Policies",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=7552",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-08T09:47:10.744Z"
     }
   },
   "sections": {
