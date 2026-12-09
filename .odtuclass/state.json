@@ -3348,6 +3348,24 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-08T23:17:18.843Z"
+    },
+    "announcement:694:forum-7662": {
+      "id": "announcement:694:forum-7662",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 694,
+      "courseName": "[BIOL 109 Section 1] Introduction to Molecular Biology",
+      "moduleId": "forum-7662",
+      "moduleType": "forum",
+      "title": "Today's lecture is cancelled",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=7662",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-09T09:34:29.318Z"
     }
   },
   "sections": {
