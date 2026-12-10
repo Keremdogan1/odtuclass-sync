@@ -3387,6 +3387,24 @@
       "contentHash": "d30c9de9d235cdb31ca179d8655d6ce76b675bec26a935c61db5fa101f7f7066",
       "event": "created",
       "seenAt": "2026-12-10T02:21:59.333Z"
+    },
+    "announcement:3015:forum-7855": {
+      "id": "announcement:3015:forum-7855",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 3015,
+      "courseName": "[CENG 100 Section 1] Computer Engineering Orientation",
+      "moduleId": "forum-7855",
+      "moduleType": "forum",
+      "title": "No CENG100 lecture tomorrow",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=7855",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-10T19:18:28.473Z"
     }
   },
   "sections": {
@@ -5647,6 +5665,23 @@
       "reason": "Gemini (gemini-flash-latest): The document contains weekly recitation problems and exercises for students to solve.",
       "seenAt": "2026-12-10T02:24:09.428Z",
       "updatedAt": "2026-12-10T02:24:09.428Z"
+    },
+    "resource:4833:10233-20261-101-Writing-1-Student-Guidelines.p": {
+      "id": "resource:4833:10233-20261-101-Writing-1-Student-Guidelines.p",
+      "type": "resource",
+      "courseId": 4833,
+      "courseName": "ENG 101 All Sections",
+      "moduleId": "10233-1",
+      "name": "20261 101 Writing 1 Student Guidelines",
+      "filename": "20261 101 Writing 1 Student Guidelines.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/129774/mod_folder/content/0/20261%20101%20Writing%201%20Student%20Guidelines.pdf?forcedownload=1",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-flash-latest): This is an administrative guidelines document detailing the format, rules, and procedures for an in-class writing task, rather than an assignment sheet with problems or lecture slides.",
+      "seenAt": "2026-12-10T19:15:41.164Z",
+      "updatedAt": "2026-12-10T19:15:41.164Z"
     }
   }
 }
