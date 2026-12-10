@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T09:34:11.480Z",
+  "updatedAt": "2026-12-10T02:28:29.935Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -762,6 +762,36 @@
       "filesize": 1264280,
       "reason": "Gemini (gemini-3-flash-preview): The document is explicitly titled as a 'Prelecture' slide deck for Week 11, contains slide numbering (e.g., '1 of 32'), and presents teaching content on programming concepts like recursion and iteration.",
       "syncedAt": "2026-12-08T09:46:48.292Z"
+    },
+    "CENG111/Ceng111-2026--Week11a.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week11a.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week11a.pdf",
+      "filename": "Ceng111-2026--Week11a.pdf",
+      "formattedFilename": "2026 Week 11a.pdf",
+      "weekKey": "11a",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week11a.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week11a.pdf?forcedownload=1",
+      "filesize": 1264280,
+      "reason": "Gemini (gemini-flash-latest): The document is a weekly lecture slide deck covering iteration, loops, and backtracking in Python.",
+      "syncedAt": "2026-12-10T02:28:17.116Z"
+    },
+    "CENG111/Ceng111-2026--Week11b_Prelecture.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week11b_Prelecture.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week11b_Prelecture.pdf",
+      "filename": "Ceng111-2026--Week11b_Prelecture.pdf",
+      "formattedFilename": "2026 Week 11b Prelecture.pdf",
+      "weekKey": "11b",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week11b_Prelecture.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week11b_Prelecture.pdf?forcedownload=1",
+      "filesize": 1541841,
+      "reason": "Gemini (gemini-3-flash-preview): The document is explicitly labeled as 'Prelecture' and 'Slides' in the metadata and filename. The content follows a slide-based structure with page numbers and covers teaching topics such as iteration, loops, and sorting algorithms.",
+      "syncedAt": "2026-12-10T02:28:23.364Z"
     }
   },
   "evaluatedNonSlides": {

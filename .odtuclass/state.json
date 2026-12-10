@@ -3366,6 +3366,27 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-09T09:34:29.318Z"
+    },
+    "assignment:5083:pdf-05472355": {
+      "id": "assignment:5083:pdf-05472355",
+      "type": "assignment",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "sectionId": null,
+      "sectionName": null,
+      "sectionNumber": null,
+      "moduleId": "pdf-05472355",
+      "moduleType": "pdf_assignment",
+      "title": "Math 119 2026-1 Recitation Week 11",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=110109",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "description": "MATH 119 Recitation Problems – Week 11 Fall 2026-2027\nQ1. Evaluate the following integrals.\n(a)\nZ x2\n1 − x4 dx (b)\nZ 3x + 5\n(x − 1)2(x + 2) dx (c)\nZ 64\n1\ndx\n√x + 3\n√x\n(d)\nZ ln (x2 + x + 1)\nx2 dx\n(IBP and partial fraction)\n(e)\nZ x3\nx2 + 2x + 5 dx (f)\nZ x − 3\n(x2 + 4)2 dx\n(g)\nZ 3/2\n0\nt2 dt\n√9 − 4t2 (h)\nZ 5 dx\n√25x2 − 9 , x > 3/5 (i)\nZ dx\nx(1 + x2)3/2\n(j)\nZ p\nx2 + 2x + 2 dx\n(completing square + inv.trig.subs.)\n(k)\nZ dx\n2 + sin x (l)\nZ π/2\n0\ne2θ sin 3θ dθ\nQ2. Evaluate\nZ 1\n−1\n(sin(tan(x)) + x2) dx.\n1\n-- 1 of 1 --",
+      "content": "MATH 119 Recitation Problems – Week 11 Fall 2026-2027\nQ1. Evaluate the following integrals.\n(a)\nZ x2\n1 − x4 dx (b)\nZ 3x + 5\n(x − 1)2(x + 2) dx (c)\nZ 64\n1\ndx\n√x + 3\n√x\n(d)\nZ ln (x2 + x + 1)\nx2 dx\n(IBP and partial fraction)\n(e)\nZ x3\nx2 + 2x + 5 dx (f)\nZ x − 3\n(x2 + 4)2 dx\n(g)\nZ 3/2\n0\nt2 dt\n√9 − 4t2 (h)\nZ 5 dx\n√25x2 − 9 , x > 3/5 (i)\nZ dx\nx(1 + x2)3/2\n(j)\nZ p\nx2 + 2x + 2 dx\n(completing square + inv.trig.subs.)\n(k)\nZ dx\n2 + sin x (l)\nZ π/2\n0\ne2θ sin 3θ dθ\nQ2. Evaluate\nZ 1\n−1\n(sin(tan(x)) + x2) dx.\n1\n-- 1 of 1 --",
+      "contentHash": "d30c9de9d235cdb31ca179d8655d6ce76b675bec26a935c61db5fa101f7f7066",
+      "event": "created",
+      "seenAt": "2026-12-10T02:21:59.333Z"
     }
   },
   "sections": {
@@ -5609,6 +5630,23 @@
       "reason": "Gemini (gemini-flash-latest): This document is an exam solution key (Midterm 2 sample solution), which is explicitly classified as neither an assignment nor a slide deck.",
       "seenAt": "2026-12-08T23:13:06.170Z",
       "updatedAt": "2026-12-08T23:13:06.170Z"
+    },
+    "resource:5083:110109": {
+      "id": "resource:5083:110109",
+      "type": "resource",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "moduleId": 110109,
+      "name": "Math 119 2026-1 Recitation Week 11",
+      "filename": "Math 119 2026-1 Recitation Week 11.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=110109",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": true,
+      "format": "weekly_problems",
+      "reason": "Gemini (gemini-flash-latest): The document contains weekly recitation problems and exercises for students to solve.",
+      "seenAt": "2026-12-10T02:24:09.428Z",
+      "updatedAt": "2026-12-10T02:24:09.428Z"
     }
   }
 }
