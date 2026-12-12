@@ -3405,6 +3405,24 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-10T19:18:28.473Z"
+    },
+    "assignment:5129:105622": {
+      "id": "assignment:5129:105622",
+      "type": "assignment",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "sectionId": 92634,
+      "sectionName": "General",
+      "sectionNumber": 0,
+      "moduleId": 105622,
+      "moduleType": "assign",
+      "title": "Lab Exam 2 (A)",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/assign/view.php?id=105622",
+      "openAt": "2026-12-06T10:00:00.000Z",
+      "dueAt": "2026-12-06T12:15:00.000Z",
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-12T23:40:57.636Z"
     }
   },
   "sections": {

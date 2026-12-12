@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T05:06:04.176Z",
+  "updatedAt": "2026-12-12T23:44:10.572Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -1231,6 +1231,16 @@
       "filename": "MT2_sample solution.pdf",
       "reason": "Gemini (gemini-flash-latest): This document is a sample solution / answer key for Midterm II, which is classified as an exam solution (neither an assignment to solve nor lecture slides).",
       "evaluatedAt": "2026-12-08T23:16:57.036Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/pluginfile.php/432853/mod_folder/content/0/sample_solution_A.py?forcedownload=1": {
+      "title": "sample_solution_A.py",
+      "reason": "Not a PDF or convertible Office document",
+      "evaluatedAt": "2026-12-12T23:44:04.601Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/pluginfile.php/432853/mod_folder/content/0/sample_solution_B.py?forcedownload=1": {
+      "title": "sample_solution_B.py",
+      "reason": "Not a PDF or convertible Office document",
+      "evaluatedAt": "2026-12-12T23:44:04.795Z"
     }
   }
 }
