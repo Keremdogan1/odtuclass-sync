@@ -3531,6 +3531,42 @@
       "contentHash": "f82f17e7f842bec160a5f2b8d5d85a0515d3e74a76a076e271996b10f181c1e1",
       "event": "created",
       "seenAt": "2026-12-14T03:14:09.894Z"
+    },
+    "announcement:5151:forum-8112": {
+      "id": "announcement:5151:forum-8112",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5151,
+      "courseName": "[BA 100 All Sections] Career Planning",
+      "moduleId": "forum-8112",
+      "moduleType": "forum",
+      "title": "BA100 – Week 11 Course Announcement",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=8112",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-14T20:27:53.087Z"
+    },
+    "announcement:5129:forum-8183": {
+      "id": "announcement:5129:forum-8183",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-8183",
+      "moduleType": "forum",
+      "title": "About You & AI",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=8183",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-14T20:27:53.087Z"
     }
   },
   "sections": {
