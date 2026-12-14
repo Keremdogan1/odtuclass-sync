@@ -3,12 +3,18 @@
   "type": "assignment",
   "courseId": 4701,
   "courseName": "[OHS 101 ALL SECTIONS] Occupational Health and Safety-I",
+  "sectionId": 84634,
+  "sectionName": "Chapter 13 (December 21 - December 27, 2026)",
+  "sectionNumber": 13,
   "moduleId": 4858,
   "moduleType": "hvp",
-  "title": "Interactive Video  Interactive Content",
+  "title": "Interactive Video",
   "url": "https://odtuclass2026f.metu.edu.tr/mod/hvp/view.php?id=4858",
   "openAt": null,
   "dueAt": null,
   "closeAt": null,
-  "seenAt": "2026-10-02T20:06:57.904Z"
+  "status": "done",
+  "event": "updated",
+  "statusChanged": true,
+  "dueChanged": false
 }

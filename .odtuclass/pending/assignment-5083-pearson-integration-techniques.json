@@ -10,8 +10,10 @@
   "openAt": null,
   "dueAt": "2026-12-18T20:59:00.000Z",
   "closeAt": null,
-  "status": "todo",
-  "content": "18/12/26 11:59pm Homework Integration Techniques",
-  "contentHash": "3995cbc980b23b146c65c3afc15ec4eacac0988c59c1e036a82bbaa5e419f43d",
-  "event": "created"
+  "status": "done",
+  "content": "18/12/2611:59pm Homework Integration Techniques see score for Integration Techniques",
+  "contentHash": "381f8f51ceb24e56a3e1af09680a39f00f7d2e4ffeaba23b2e4cdb00ac0a0479",
+  "event": "updated",
+  "statusChanged": true,
+  "dueChanged": false
 }

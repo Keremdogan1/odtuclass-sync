@@ -1,0 +1,18 @@
+{
+  "id": "assignment:4701:4857",
+  "type": "assignment",
+  "courseId": 4701,
+  "courseName": "[OHS 101 ALL SECTIONS] Occupational Health and Safety-I",
+  "sectionId": 84633,
+  "sectionName": "Chapter 12 (December 14 - December 20, 2026)",
+  "sectionNumber": 12,
+  "moduleId": 4857,
+  "moduleType": "quiz",
+  "title": "Quiz 12",
+  "url": "https://odtuclass2026f.metu.edu.tr/mod/quiz/view.php?id=4857",
+  "openAt": "2026-12-13T21:00:00.000Z",
+  "dueAt": null,
+  "closeAt": "2026-12-20T20:59:00.000Z",
+  "status": "todo",
+  "event": "created"
+}
