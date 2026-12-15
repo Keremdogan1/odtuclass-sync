@@ -3567,6 +3567,42 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-14T20:27:53.087Z"
+    },
+    "assignment:5083:pearson-improper-intergrals": {
+      "id": "assignment:5083:pearson-improper-intergrals",
+      "type": "assignment",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "moduleId": "pearson-improper-intergrals",
+      "moduleType": "pearson",
+      "title": "Homework: Improper Intergrals",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/lti/view.php?id=24039",
+      "openAt": null,
+      "dueAt": "2026-12-25T20:59:00.000Z",
+      "closeAt": null,
+      "status": "todo",
+      "content": "25/12/26 11:59pm Homework Improper Intergrals",
+      "contentHash": "8dcdb0c6785dd15265880ee7f25c89642bf398d04606489483c8d6a3eca14a05",
+      "event": "created",
+      "seenAt": "2026-12-15T18:13:05.734Z"
+    },
+    "announcement:5129:forum-8241": {
+      "id": "announcement:5129:forum-8241",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-8241",
+      "moduleType": "forum",
+      "title": "Return value for grid = [[None]], and cases for empty grid",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=8241",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-15T18:16:17.370Z"
     }
   },
   "sections": {

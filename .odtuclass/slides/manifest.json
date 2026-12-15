@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T09:12:46.222Z",
+  "updatedAt": "2026-12-15T18:16:00.010Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -822,6 +822,21 @@
       "filesize": 1614120,
       "reason": "Gemini (gemini-3-flash-preview): The document is explicitly titled as 'Week 12a Prelecture', contains slide numbering (e.g., '1 of 43'), and presents educational content on computer science topics like iteration, recursion, and time complexity in a presentation format.",
       "syncedAt": "2026-12-15T09:12:38.994Z"
+    },
+    "CENG111/Ceng111-2026--Week12a.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week12a.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week12a.pdf",
+      "filename": "Ceng111-2026--Week12a.pdf",
+      "formattedFilename": "2026 Week 12a.pdf",
+      "weekKey": "12a",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week12a.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week12a.pdf?forcedownload=1",
+      "filesize": 1274786,
+      "reason": "Gemini (gemini-flash-latest): The document is a lecture presentation slide deck for Week 12 covering recursion, iteration, and algorithm complexity.",
+      "syncedAt": "2026-12-15T18:15:52.510Z"
     }
   },
   "evaluatedNonSlides": {
