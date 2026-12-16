@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T18:16:00.010Z",
+  "updatedAt": "2026-12-16T09:13:33.995Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -837,6 +837,21 @@
       "filesize": 1274786,
       "reason": "Gemini (gemini-flash-latest): The document is a lecture presentation slide deck for Week 12 covering recursion, iteration, and algorithm complexity.",
       "syncedAt": "2026-12-15T18:15:52.510Z"
+    },
+    "BIOL109/Chapter 13_How Populations Evolve_.pdf": {
+      "id": "slide:BIOL109:Chapter 13_How Populations Evolve_.pdf",
+      "courseId": 694,
+      "courseName": "[BIOL 109 Section 1] Introduction to Molecular Biology",
+      "courseCode": "BIOL109",
+      "title": "Evolution",
+      "filename": "Chapter 13_How Populations Evolve_.pdf",
+      "formattedFilename": "Chapter 13_How Populations Evolve_.pdf",
+      "weekKey": null,
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=117830",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/437472/mod_resource/content/1/Chapter%2013_How%20Populations%20Evolve_.pdf",
+      "filesize": 1329426,
+      "reason": "Gemini (gemini-flash-latest): The document is a 25-page lecture presentation slide deck covering Chapter 13 on how populations evolve.",
+      "syncedAt": "2026-12-16T09:13:23.862Z"
     }
   },
   "evaluatedNonSlides": {

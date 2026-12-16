@@ -3603,6 +3603,24 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-15T18:16:17.370Z"
+    },
+    "announcement:694:forum-8345": {
+      "id": "announcement:694:forum-8345",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 694,
+      "courseName": "[BIOL 109 Section 1] Introduction to Molecular Biology",
+      "moduleId": "forum-8345",
+      "moduleType": "forum",
+      "title": "Final exam info.",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=8345",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-16T09:13:51.543Z"
     }
   },
   "sections": {
@@ -5880,6 +5898,23 @@
       "reason": "Gemini (gemini-flash-latest): This is an administrative guidelines document detailing the format, rules, and procedures for an in-class writing task, rather than an assignment sheet with problems or lecture slides.",
       "seenAt": "2026-12-10T19:15:41.164Z",
       "updatedAt": "2026-12-10T19:15:41.164Z"
+    },
+    "resource:694:117830": {
+      "id": "resource:694:117830",
+      "type": "resource",
+      "courseId": 694,
+      "courseName": "[BIOL 109 Section 1] Introduction to Molecular Biology",
+      "moduleId": 117830,
+      "name": "Evolution",
+      "filename": "Evolution.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=117830",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "lecture_slides",
+      "reason": "Gemini (gemini-3-flash-preview): The document contains slide numbering (e.g., '-- 1 of 25 --'), bulleted educational content, and chapter-based headings typical of a lecture presentation deck.",
+      "seenAt": "2026-12-16T09:07:27.333Z",
+      "updatedAt": "2026-12-16T09:07:27.333Z"
     }
   }
 }
