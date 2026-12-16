@@ -3621,6 +3621,63 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-16T09:13:51.543Z"
+    },
+    "assignment:5083:pdf-ffbd16e5": {
+      "id": "assignment:5083:pdf-ffbd16e5",
+      "type": "assignment",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "sectionId": null,
+      "sectionName": null,
+      "sectionNumber": null,
+      "moduleId": "pdf-ffbd16e5",
+      "moduleType": "pdf_assignment",
+      "title": "Math 119 2026-1 Recitation Week 12",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=118058",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "description": "MATH 119 Recitation Problems – Week 12 Fall 2026-2027\nQ1. (a) Explain why\nZ 1\n−1\nx−2 dx is improper. Does it converge?\n(b) Is\nZ π/2\n0\nsin √t\n√t dt improper?\n(No! Because the integrand has a removable discontinuity at t = 0 since lim\nt→0+\nsin √t\n√t = 1, so it is bounded on (0, π/2].)\nQ2. Evaluate the following integrals or show that they diverge.\n(a)\nZ ∞\n0\ndx\n1 + ex\n(b)\nZ 4\n0\nln x\n√x dx\n(c)\nZ 2\n0\n1\n√2x − x2 dx\n(d)\nZ ∞\n1\narctan x\nx2 dx\n(e)\nZ ∞\n−∞\n2x3\nx4 + 1 dx\n(f)\nZ ∞\n−∞\nxe−x dx\nQ3. For each of the following, first verify the given inequality* on the indicated interval, and then\nuse it to determine whether the improper integral converges or diverges.\n(a)\nZ 3\n2\ndx",
+      "content": "MATH 119 Recitation Problems – Week 12 Fall 2026-2027\nQ1. (a) Explain why\nZ 1\n−1\nx−2 dx is improper. Does it converge?\n(b) Is\nZ π/2\n0\nsin √t\n√t dt improper?\n(No! Because the integrand has a removable discontinuity at t = 0 since lim\nt→0+\nsin √t\n√t = 1, so it is bounded on (0, π/2].)\nQ2. Evaluate the following integrals or show that they diverge.\n(a)\nZ ∞\n0\ndx\n1 + ex\n(b)\nZ 4\n0\nln x\n√x dx\n(c)\nZ 2\n0\n1\n√2x − x2 dx\n(d)\nZ ∞\n1\narctan x\nx2 dx\n(e)\nZ ∞\n−∞\n2x3\nx4 + 1 dx\n(f)\nZ ∞\n−∞\nxe−x dx\nQ3. For each of the following, first verify the given inequality* on the indicated interval, and then\nuse it to determine whether the improper integral converges or diverges.\n(a)\nZ 3\n2\ndx",
+      "contentHash": "588dc1d51f2b445bebe6788d75c3cbc7ad3da13c82406195793b08bc88e13800",
+      "event": "created",
+      "seenAt": "2026-12-16T20:46:43.895Z"
+    },
+    "announcement:5151:forum-8389": {
+      "id": "announcement:5151:forum-8389",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5151,
+      "courseName": "[BA 100 All Sections] Career Planning",
+      "moduleId": "forum-8389",
+      "moduleType": "forum",
+      "title": "BA100 – Week 11 Course New Link Announcement",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=8389",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-16T20:51:17.757Z"
+    },
+    "announcement:5129:forum-8413": {
+      "id": "announcement:5129:forum-8413",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-8413",
+      "moduleType": "forum",
+      "title": "Lab Exam 2 Test Cases",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=8413",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-16T20:51:17.757Z"
     }
   },
   "sections": {
@@ -5915,6 +5972,23 @@
       "reason": "Gemini (gemini-3-flash-preview): The document contains slide numbering (e.g., '-- 1 of 25 --'), bulleted educational content, and chapter-based headings typical of a lecture presentation deck.",
       "seenAt": "2026-12-16T09:07:27.333Z",
       "updatedAt": "2026-12-16T09:07:27.333Z"
+    },
+    "resource:5083:118058": {
+      "id": "resource:5083:118058",
+      "type": "resource",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "moduleId": 118058,
+      "name": "Math 119 2026-1 Recitation Week 12",
+      "filename": "Math 119 2026-1 Recitation Week 12.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=118058",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": true,
+      "format": "weekly_problems",
+      "reason": "Gemini (gemini-flash-latest): The document contains weekly recitation problem exercises for students to solve in Week 12.",
+      "seenAt": "2026-12-16T20:47:59.634Z",
+      "updatedAt": "2026-12-16T20:47:59.634Z"
     }
   }
 }
