@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-17T04:38:06.559Z",
+  "updatedAt": "2026-12-17T15:04:16.342Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -852,6 +852,36 @@
       "filesize": 1329426,
       "reason": "Gemini (gemini-flash-latest): The document is a 25-page lecture presentation slide deck covering Chapter 13 on how populations evolve.",
       "syncedAt": "2026-12-16T09:13:23.862Z"
+    },
+    "CENG111/Ceng111-2026--Week12b.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week12b.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week12b.pdf",
+      "filename": "Ceng111-2026--Week12b.pdf",
+      "formattedFilename": "2026 Week 12b.pdf",
+      "weekKey": "12b",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week12b.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week12b.pdf?forcedownload=1",
+      "filesize": 1083691,
+      "reason": "Gemini (gemini-flash-latest): The document is a lecture presentation slide deck covering Week 12b topics on recursion, iteration, and computational complexity notations.",
+      "syncedAt": "2026-12-17T14:59:56.302Z"
+    },
+    "ENG101/Feedback for Writing 1 New.pdf": {
+      "id": "slide:ENG101:Feedback for Writing 1 New.pdf",
+      "courseId": 3533,
+      "courseName": "[ENG 101 Section 119] English for Academic Purposes I",
+      "courseCode": "ENG101",
+      "title": "Writing 1 Feedback",
+      "filename": "Feedback for Writing 1 New.pdf",
+      "formattedFilename": "Feedback for Writing 1 New.pdf",
+      "weekKey": null,
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=117811",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/437453/mod_resource/content/2/Feedback%20for%20Writing%201%20New.pptx",
+      "filesize": 1385060,
+      "reason": "Gemini (gemini-flash-latest): The document is a 22-slide presentation deck reviewing feedback, prompt analysis, and writing techniques for an academic writing task.",
+      "syncedAt": "2026-12-17T15:03:12.444Z"
     }
   },
   "evaluatedNonSlides": {
@@ -1316,6 +1346,13 @@
       "title": "test_cases_B.txt",
       "reason": "Not a PDF or convertible Office document",
       "evaluatedAt": "2026-12-16T20:50:56.777Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=118532": {
+      "courseCode": "ENG101",
+      "title": "Module 3 Transcripts",
+      "filename": "MODULE 3 TRANSCRIPTS.pdf",
+      "reason": "Gemini (gemini-flash-latest): This document contains video transcripts provided as supplementary listening/reading material for a module, rather than an assignment or lecture slides.",
+      "evaluatedAt": "2026-12-17T15:04:10.932Z"
     }
   }
 }
