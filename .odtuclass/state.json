@@ -3493,7 +3493,7 @@
       "openAt": "2026-12-13T21:00:00.000Z",
       "dueAt": null,
       "closeAt": "2026-12-20T20:59:00.000Z",
-      "status": "todo",
+      "status": "done",
       "seenAt": "2026-12-14T03:12:00.970Z"
     },
     "assignment:4701:4859": {
