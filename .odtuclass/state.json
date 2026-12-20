@@ -3714,6 +3714,42 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-17T15:04:32.507Z"
+    },
+    "assignment:5129:121839": {
+      "id": "assignment:5129:121839",
+      "type": "assignment",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "sectionId": 196057,
+      "sectionName": "LE4 Links and Resources",
+      "sectionNumber": 2,
+      "moduleId": 121839,
+      "moduleType": "assign",
+      "title": "Lab Exam 4 (Preliminary)",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/assign/view.php?id=121839",
+      "openAt": "2026-12-19T21:00:00.000Z",
+      "dueAt": "2027-01-01T20:59:00.000Z",
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-20T16:47:46.610Z"
+    },
+    "announcement:5129:forum-8790": {
+      "id": "announcement:5129:forum-8790",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-8790",
+      "moduleType": "forum",
+      "title": "LE4 and LE4 Preliminary",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=8790",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-20T16:51:08.717Z"
     }
   },
   "sections": {
