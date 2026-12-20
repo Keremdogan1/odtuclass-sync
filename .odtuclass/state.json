@@ -3492,7 +3492,7 @@
       "url": "https://odtuclass2026f.metu.edu.tr/mod/quiz/view.php?id=4857",
       "openAt": "2026-12-13T21:00:00.000Z",
       "dueAt": null,
-      "closeAt": "2026-12-20T20:59:00.000Z",
+      "closeAt": null,
       "status": "done",
       "seenAt": "2026-12-14T03:12:00.970Z"
     },
@@ -3750,6 +3750,24 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-20T16:51:08.717Z"
+    },
+    "assignment:4849:pearson-hw-11": {
+      "id": "assignment:4849:pearson-hw-11",
+      "type": "assignment",
+      "courseId": 4849,
+      "courseName": "[PHYS 105 ALL SECTIONS] General Physics I",
+      "moduleId": "pearson-hw-11",
+      "moduleType": "pearson",
+      "title": "HW-11",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/lti/view.php?id=8699",
+      "openAt": "2026-09-24T04:00:00.000Z",
+      "dueAt": "2026-12-27T20:59:00.000Z",
+      "closeAt": null,
+      "status": "todo",
+      "content": "HW-11 | Start: 2026-09-24T04:00:00.000Z | Due: 2026-12-27T20:59:00.000Z | Status: todo",
+      "contentHash": "ebfb2df72e7e893e11fa1922ed6eeecbeb7086dc91aabf661e60c783b3bbbe6b",
+      "event": "created",
+      "seenAt": "2026-12-20T23:05:49.682Z"
     }
   },
   "sections": {
