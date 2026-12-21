@@ -6130,6 +6130,40 @@
       "reason": "Gemini (gemini-flash-latest): This document is a grading rubric outlining evaluation criteria and task expectations for a writing assessment, which constitutes an administrative evaluation document.",
       "seenAt": "2026-12-17T14:54:43.707Z",
       "updatedAt": "2026-12-17T14:54:43.707Z"
+    },
+    "resource:4833:122797": {
+      "id": "resource:4833:122797",
+      "type": "resource",
+      "courseId": 4833,
+      "courseName": "ENG 101 All Sections",
+      "moduleId": 122797,
+      "name": "20261 ENG 101 Final Exam Announcement",
+      "filename": "20261 ENG 101 Final Exam Announcement.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=122797",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-3-flash-preview): The document is an administrative announcement providing details about the final exam schedule, content requirements, and grade objection procedures. It contains no lecture content or practice problems.",
+      "seenAt": "2026-12-21T11:30:45.285Z",
+      "updatedAt": "2026-12-21T11:30:45.285Z"
+    },
+    "resource:4833:122593": {
+      "id": "resource:4833:122593",
+      "type": "resource",
+      "courseId": 4833,
+      "courseName": "ENG 101 All Sections",
+      "moduleId": 122593,
+      "name": "20261 101 Final Exam Rubric",
+      "filename": "20261 101 Final Exam Rubric.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=122593",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-3-flash-preview): The document is a grading rubric for a final exam, which is explicitly categorized as an administrative document and not a slide deck or a set of problems for students to solve.",
+      "seenAt": "2026-12-21T11:30:45.285Z",
+      "updatedAt": "2026-12-21T11:30:45.285Z"
     }
   }
 }
