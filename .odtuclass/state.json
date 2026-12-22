@@ -6200,6 +6200,40 @@
       "reason": "Gemini (gemini-3-flash-preview): The document is a grading rubric for a final exam, which is explicitly categorized as an administrative document and not a slide deck or a set of problems for students to solve.",
       "seenAt": "2026-12-21T11:30:45.285Z",
       "updatedAt": "2026-12-21T11:30:45.285Z"
+    },
+    "resource:4849:126919": {
+      "id": "resource:4849:126919",
+      "type": "resource",
+      "courseId": 4849,
+      "courseName": "[PHYS 105 ALL SECTIONS] General Physics I",
+      "moduleId": 126919,
+      "name": "105-20261-MT2-A+B-soln",
+      "filename": "105-20261-MT2-A+B-soln.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=126919",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-flash-latest): This is an exam solution document for a midterm exam, which is explicitly categorized as neither an assignment nor a lecture slide.",
+      "seenAt": "2026-12-22T21:18:34.082Z",
+      "updatedAt": "2026-12-22T21:18:34.082Z"
+    },
+    "resource:4849:127021": {
+      "id": "resource:4849:127021",
+      "type": "resource",
+      "courseId": 4849,
+      "courseName": "[PHYS 105 ALL SECTIONS] General Physics I",
+      "moduleId": 127021,
+      "name": "106-20261-MT2-A+B-averages",
+      "filename": "106-20261-MT2-A+B-averages.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=127021",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-flash-latest): The document displays midterm exam grade statistics and averages, making it an administrative report rather than an assignment or lecture slides.",
+      "seenAt": "2026-12-22T21:18:34.082Z",
+      "updatedAt": "2026-12-22T21:18:34.082Z"
     }
   }
 }
