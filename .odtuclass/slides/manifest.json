@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T05:30:37.961Z",
+  "updatedAt": "2026-12-22T08:50:33.854Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -882,6 +882,21 @@
       "filesize": 1385060,
       "reason": "Gemini (gemini-flash-latest): The document is a 22-slide presentation deck reviewing feedback, prompt analysis, and writing techniques for an academic writing task.",
       "syncedAt": "2026-12-17T15:03:12.444Z"
+    },
+    "CENG111/Ceng111-2026--Week13a-Prelecture.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week13a-Prelecture.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week13a-Prelecture.pdf",
+      "filename": "Ceng111-2026--Week13a-Prelecture.pdf",
+      "formattedFilename": "2026 Week 13a Prelecture.pdf",
+      "weekKey": "13a",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week13a-Prelecture.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week13a-Prelecture.pdf?forcedownload=1",
+      "filesize": 1108447,
+      "reason": "Gemini (gemini-3-flash-preview): The document is explicitly labeled as 'Prelecture' slides for Week 13, contains slide numbering (e.g., 1 of 39), and presents educational content on computational complexity and abstract data types.",
+      "syncedAt": "2026-12-22T08:50:25.589Z"
     }
   },
   "evaluatedNonSlides": {
