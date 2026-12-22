@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T08:50:33.854Z",
+  "updatedAt": "2026-12-22T15:37:20.901Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -897,6 +897,21 @@
       "filesize": 1108447,
       "reason": "Gemini (gemini-3-flash-preview): The document is explicitly labeled as 'Prelecture' slides for Week 13, contains slide numbering (e.g., 1 of 39), and presents educational content on computational complexity and abstract data types.",
       "syncedAt": "2026-12-22T08:50:25.589Z"
+    },
+    "CENG111/Ceng111-2026--Week13a.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week13a.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week13a.pdf",
+      "filename": "Ceng111-2026--Week13a.pdf",
+      "formattedFilename": "2026 Week 13a.pdf",
+      "weekKey": "13a",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week13a.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week13a.pdf?forcedownload=1",
+      "filesize": 915541,
+      "reason": "Gemini (gemini-3-flash-preview): The document is explicitly labeled as 'Week 13a', contains slide numbers (e.g., 1 of 25), and presents lecture topics such as computational complexity and abstract data types in a presentation format.",
+      "syncedAt": "2026-12-22T15:37:11.876Z"
     }
   },
   "evaluatedNonSlides": {
@@ -1368,6 +1383,11 @@
       "filename": "MODULE 3 TRANSCRIPTS.pdf",
       "reason": "Gemini (gemini-flash-latest): This document contains video transcripts provided as supplementary listening/reading material for a module, rather than an assignment or lecture slides.",
       "evaluatedAt": "2026-12-17T15:04:10.932Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/pluginfile.php/315532/mod_folder/content/0/Python/Lab10_QueueStack_student.ipynb?forcedownload=1": {
+      "title": "Lab10_QueueStack_student.ipynb",
+      "reason": "Not a PDF or convertible Office document",
+      "evaluatedAt": "2026-12-22T15:37:14.668Z"
     }
   }
 }

@@ -3768,6 +3768,42 @@
       "contentHash": "ebfb2df72e7e893e11fa1922ed6eeecbeb7086dc91aabf661e60c783b3bbbe6b",
       "event": "created",
       "seenAt": "2026-12-20T23:05:49.682Z"
+    },
+    "announcement:5151:forum-9021": {
+      "id": "announcement:5151:forum-9021",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5151,
+      "courseName": "[BA 100 All Sections] Career Planning",
+      "moduleId": "forum-9021",
+      "moduleType": "forum",
+      "title": "BA100 – Week 12 Course Announcement",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=9021",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-22T15:37:39.005Z"
+    },
+    "announcement:5129:forum-9014": {
+      "id": "announcement:5129:forum-9014",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-9014",
+      "moduleType": "forum",
+      "title": "Lab Exam 3 Scores and Retake Announcement",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=9014",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-22T15:37:39.005Z"
     }
   },
   "sections": {
