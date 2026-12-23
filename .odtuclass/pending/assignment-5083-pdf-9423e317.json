@@ -1,0 +1,20 @@
+{
+  "id": "assignment:5083:pdf-9423e317",
+  "type": "assignment",
+  "courseId": 5083,
+  "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+  "sectionId": null,
+  "sectionName": null,
+  "sectionNumber": null,
+  "moduleId": "pdf-9423e317",
+  "moduleType": "pdf_assignment",
+  "title": "Math 119 2026-1 Recitation Week 13",
+  "url": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=128001",
+  "openAt": null,
+  "dueAt": null,
+  "closeAt": null,
+  "description": "MATH 119 Recitation Problems – Week 13 Fall 2026-2027\nQ1. Set up the integrals with respect to both x and y separately, which give the volumes of the solids\ndescribed below. Do not evaluate the integrals.\n(a) S is the solid obtained by revolving the region bounded by y = x − x2 and the x-axis about\nthe y-axis.\n(b) S is the solid obtained by revolving the region bounded by y = √cos x between x = 0 and\nx = π\n2 , the line y = 1 and the line x = π/2 about the x-axis.\n(c) S is the solid obtained by revolving the region bounded by y = √cos x between x = 0 and\nx = π\n2 , the line y = 1 and the line x = π/2 about the y-axis.\n(d) S is the solid obtained by revolving the region bounded by x = 2y − y2 and x = 0 about\nthe line x = −5.\n(e) S is the solid obtained by revolving the region bounded by y = 1\nx , x = 1, x = 2, and y = 0\nabout the line x = 3.\n(f) S is the solid obtained by revolving the region bounded by x = 2 − y, x = √y, x = 0\nabout the line y = −1.\n(g) S is the solid obtained by revolving the region bounded by x4 + y4 = 1 about the line\nx = −3.\n1\n-- 1 of 1 --",
+  "content": "MATH 119 Recitation Problems – Week 13 Fall 2026-2027\nQ1. Set up the integrals with respect to both x and y separately, which give the volumes of the solids\ndescribed below. Do not evaluate the integrals.\n(a) S is the solid obtained by revolving the region bounded by y = x − x2 and the x-axis about\nthe y-axis.\n(b) S is the solid obtained by revolving the region bounded by y = √cos x between x = 0 and\nx = π\n2 , the line y = 1 and the line x = π/2 about the x-axis.\n(c) S is the solid obtained by revolving the region bounded by y = √cos x between x = 0 and\nx = π\n2 , the line y = 1 and the line x = π/2 about the y-axis.\n(d) S is the solid obtained by revolving the region bounded by x = 2y − y2 and x = 0 about\nthe line x = −5.\n(e) S is the solid obtained by revolving the region bounded by y = 1\nx , x = 1, x = 2, and y = 0\nabout the line x = 3.\n(f) S is the solid obtained by revolving the region bounded by x = 2 − y, x = √y, x = 0\nabout the line y = −1.\n(g) S is the solid obtained by revolving the region bounded by x4 + y4 = 1 about the line\nx = −3.\n1\n-- 1 of 1 --",
+  "contentHash": "bb4ab61888f7fd9d5d80b539631a71f54a7a06661e1551df238c79e4492f619d",
+  "event": "created"
+}
