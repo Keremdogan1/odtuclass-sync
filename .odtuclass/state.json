@@ -3804,6 +3804,42 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-22T15:37:39.005Z"
+    },
+    "assignment:5083:pearson-last-hw-applications-of-integrat": {
+      "id": "assignment:5083:pearson-last-hw-applications-of-integrat",
+      "type": "assignment",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "moduleId": "pearson-last-hw-applications-of-integrat",
+      "moduleType": "pearson",
+      "title": "Homework: LAST HW: Applications of Integration",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/lti/view.php?id=24039",
+      "openAt": null,
+      "dueAt": "2026-12-30T20:59:00.000Z",
+      "closeAt": null,
+      "status": "todo",
+      "content": "30/12/26 11:59pm Homework LAST HW: Applications of Integration",
+      "contentHash": "edf52523325555d15dd2239c4b1faf4d5dbcc5ca8b19c291fedb55dcd3a82d70",
+      "event": "created",
+      "seenAt": "2026-12-23T15:30:51.579Z"
+    },
+    "announcement:5129:forum-9128": {
+      "id": "announcement:5129:forum-9128",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-9128",
+      "moduleType": "forum",
+      "title": "Update on Lab Exam 3: Changes to \"Must Retake\" Status",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=9128",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-23T15:33:01.820Z"
     }
   },
   "sections": {
