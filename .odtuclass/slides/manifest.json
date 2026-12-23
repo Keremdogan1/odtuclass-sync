@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T21:22:24.603Z",
+  "updatedAt": "2026-12-23T04:49:04.237Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -1402,6 +1402,20 @@
       "filename": "106-20261-MT2-A+B-averages.pdf",
       "reason": "Gemini (gemini-flash-latest): This document contains midterm exam grade averages and score statistics, which is purely administrative information.",
       "evaluatedAt": "2026-12-22T21:22:21.983Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=127044": {
+      "courseCode": "PHYS105",
+      "title": "106-20261-MT2-A+B-averages",
+      "filename": "106-20261-MT2-A+B-averages.pdf",
+      "reason": "Gemini (gemini-3-flash-preview): The document contains statistical data and averages for Midterm 2 (MT2) exams, which is an administrative/informational document rather than a student assignment or lecture slides.",
+      "evaluatedAt": "2026-12-23T04:48:41.679Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=127039": {
+      "courseCode": "PHYS105",
+      "title": "Grading Policy",
+      "filename": "grading policy.pdf",
+      "reason": "Gemini (gemini-3-flash-preview): The document is a grading policy and administrative notice regarding grade distribution, which falls under the category of administrative documents rather than assignments or lecture slides.",
+      "evaluatedAt": "2026-12-23T04:49:01.821Z"
     }
   }
 }

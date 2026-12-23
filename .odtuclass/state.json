@@ -6234,6 +6234,40 @@
       "reason": "Gemini (gemini-flash-latest): The document displays midterm exam grade statistics and averages, making it an administrative report rather than an assignment or lecture slides.",
       "seenAt": "2026-12-22T21:18:34.082Z",
       "updatedAt": "2026-12-22T21:18:34.082Z"
+    },
+    "resource:4849:127044": {
+      "id": "resource:4849:127044",
+      "type": "resource",
+      "courseId": 4849,
+      "courseName": "[PHYS 105 ALL SECTIONS] General Physics I",
+      "moduleId": 127044,
+      "name": "106-20261-MT2-A+B-averages",
+      "filename": "106-20261-MT2-A+B-averages.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=127044",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-3-flash-preview): The document is an administrative report showing statistical averages for Midterm 2 (MT2) exam questions, not a teaching resource or a student assignment.",
+      "seenAt": "2026-12-23T04:45:14.885Z",
+      "updatedAt": "2026-12-23T04:45:14.885Z"
+    },
+    "resource:4849:127039": {
+      "id": "resource:4849:127039",
+      "type": "resource",
+      "courseId": 4849,
+      "courseName": "[PHYS 105 ALL SECTIONS] General Physics I",
+      "moduleId": 127039,
+      "name": "Grading Policy",
+      "filename": "Grading Policy.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=127039",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-flash-latest): This is an administrative document explaining the course grading policy and distribution curve, not an assignment or lecture slide.",
+      "seenAt": "2026-12-23T04:45:14.885Z",
+      "updatedAt": "2026-12-23T04:45:14.885Z"
     }
   }
 }
