@@ -1,0 +1,18 @@
+{
+  "id": "assignment:5151:128330",
+  "type": "assignment",
+  "courseId": 5151,
+  "courseName": "[BA 100 All Sections] Career Planning",
+  "sectionId": 93130,
+  "sectionName": "General",
+  "sectionNumber": 0,
+  "moduleId": 128330,
+  "moduleType": "quiz",
+  "title": "BA 100 Final Session 3 - 16.30",
+  "url": "https://odtuclass2026f.metu.edu.tr/mod/quiz/view.php?id=128330",
+  "openAt": "2027-01-06T13:30:00.000Z",
+  "dueAt": null,
+  "closeAt": "2027-01-06T14:00:00.000Z",
+  "status": "todo",
+  "event": "created"
+}
