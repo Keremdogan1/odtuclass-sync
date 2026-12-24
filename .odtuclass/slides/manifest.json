@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T05:08:11.613Z",
+  "updatedAt": "2026-12-24T08:47:40.249Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -912,6 +912,21 @@
       "filesize": 915541,
       "reason": "Gemini (gemini-3-flash-preview): The document is explicitly labeled as 'Week 13a', contains slide numbers (e.g., 1 of 25), and presents lecture topics such as computational complexity and abstract data types in a presentation format.",
       "syncedAt": "2026-12-22T15:37:11.876Z"
+    },
+    "CENG111/Ceng111-2026--Week13b-Prelecture.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week13b-Prelecture.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week13b-Prelecture.pdf",
+      "filename": "Ceng111-2026--Week13b-Prelecture.pdf",
+      "formattedFilename": "2026 Week 13b Prelecture.pdf",
+      "weekKey": "13b",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week13b-Prelecture.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week13b-Prelecture.pdf?forcedownload=1",
+      "filesize": 882536,
+      "reason": "Gemini (gemini-3-flash-preview): The document is explicitly labeled as 'Prelecture' and 'Slides' in the metadata and filename. The content consists of teaching material on data structures (Stacks, Queues, Trees) with slide-style formatting and page counts.",
+      "syncedAt": "2026-12-24T08:44:28.997Z"
     }
   },
   "evaluatedNonSlides": {
@@ -1416,6 +1431,13 @@
       "filename": "grading policy.pdf",
       "reason": "Gemini (gemini-3-flash-preview): The document is a grading policy and administrative notice regarding grade distribution, which falls under the category of administrative documents rather than assignments or lecture slides.",
       "evaluatedAt": "2026-12-23T04:49:01.821Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=128167": {
+      "courseCode": "MATH119",
+      "title": "Attendance Finalization Policy",
+      "filename": "attendance.pdf",
+      "reason": "Gemini (gemini-flash-latest): Administrative announcement outlining the attendance finalization policy and NA grade criteria.",
+      "evaluatedAt": "2026-12-24T08:47:35.063Z"
     }
   }
 }

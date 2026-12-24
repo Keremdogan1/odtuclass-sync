@@ -3861,6 +3861,42 @@
       "contentHash": "bb4ab61888f7fd9d5d80b539631a71f54a7a06661e1551df238c79e4492f619d",
       "event": "created",
       "seenAt": "2026-12-23T21:20:28.096Z"
+    },
+    "assignment:5129:120794": {
+      "id": "assignment:5129:120794",
+      "type": "assignment",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "sectionId": 195801,
+      "sectionName": "LE3  Links and Resources",
+      "sectionNumber": 1,
+      "moduleId": 120794,
+      "moduleType": "assign",
+      "title": "Lab Exam 3 (A)",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/assign/view.php?id=120794",
+      "openAt": "2026-12-20T10:05:00.000Z",
+      "dueAt": "2026-12-20T12:10:00.000Z",
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-24T08:41:03.385Z"
+    },
+    "announcement:5083:forum-9174": {
+      "id": "announcement:5083:forum-9174",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "moduleId": "forum-9174",
+      "moduleType": "forum",
+      "title": "Attendance Finalization Policy",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=9174",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-24T08:47:58.064Z"
     }
   },
   "sections": {
@@ -6342,6 +6378,23 @@
       "reason": "Gemini (gemini-3-flash-preview): The document is explicitly titled 'Recitation Problems' and contains a list of mathematical exercises for students to solve, which fits the criteria for an assignment/problem sheet.",
       "seenAt": "2026-12-23T21:20:31.783Z",
       "updatedAt": "2026-12-23T21:20:31.783Z"
+    },
+    "resource:5083:128167": {
+      "id": "resource:5083:128167",
+      "type": "resource",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "moduleId": 128167,
+      "name": "Attendance Finalization Policy",
+      "filename": "Attendance Finalization Policy.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=128167",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-flash-latest): This is an administrative policy document detailing course attendance finalization and NA criteria, with no lecture content or assigned problems.",
+      "seenAt": "2026-12-24T08:41:30.548Z",
+      "updatedAt": "2026-12-24T08:41:30.548Z"
     }
   }
 }
