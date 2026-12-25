@@ -3987,6 +3987,24 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-24T15:27:40.562Z"
+    },
+    "announcement:5129:forum-9322": {
+      "id": "announcement:5129:forum-9322",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-9322",
+      "moduleType": "forum",
+      "title": "Revised Lab Sections Due to New Year's Holiday",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=9322",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-25T15:42:48.102Z"
     }
   },
   "sections": {
@@ -6485,6 +6503,23 @@
       "reason": "Gemini (gemini-flash-latest): This is an administrative policy document detailing course attendance finalization and NA criteria, with no lecture content or assigned problems.",
       "seenAt": "2026-12-24T08:41:30.548Z",
       "updatedAt": "2026-12-24T08:41:30.548Z"
+    },
+    "resource:5275:130295": {
+      "id": "resource:5275:130295",
+      "type": "resource",
+      "courseId": 5275,
+      "courseName": "[Phys 105, 111, 181 Labs] General Physics I Labs",
+      "moduleId": 130295,
+      "name": "Make-Up Schedule 28-30 December 2026",
+      "filename": "Make-Up Schedule 28-30 December 2026.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=130295",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-3-flash-preview): The document is a make-up lab schedule listing student IDs and time slots, which is an administrative document and not an assignment or lecture slides.",
+      "seenAt": "2026-12-25T15:38:17.879Z",
+      "updatedAt": "2026-12-25T15:38:17.879Z"
     }
   }
 }

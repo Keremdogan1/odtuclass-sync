@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T04:36:46.114Z",
+  "updatedAt": "2026-12-25T15:42:29.470Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -1438,6 +1438,13 @@
       "filename": "attendance.pdf",
       "reason": "Gemini (gemini-flash-latest): Administrative announcement outlining the attendance finalization policy and NA grade criteria.",
       "evaluatedAt": "2026-12-24T08:47:35.063Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=130295": {
+      "courseCode": "PHYS105",
+      "title": "Make-Up Schedule 28-30 December 2026",
+      "filename": "PHYS Labs Make-Up Schedule 28-30 December 2026.pdf",
+      "reason": "Gemini (gemini-flash-latest): This is an administrative make-up lab schedule listing student IDs and session times, not lecture slides or an assignment.",
+      "evaluatedAt": "2026-12-25T15:42:27.346Z"
     }
   }
 }
