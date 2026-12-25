@@ -10,8 +10,10 @@
   "openAt": null,
   "dueAt": "2026-12-25T20:59:00.000Z",
   "closeAt": null,
-  "status": "todo",
-  "content": "25/12/26 11:59pm Homework Improper Intergrals",
-  "contentHash": "8dcdb0c6785dd15265880ee7f25c89642bf398d04606489483c8d6a3eca14a05",
-  "event": "created"
+  "status": "done",
+  "content": "25/12/2611:59pm Homework Improper Intergrals see score for Improper Intergrals",
+  "contentHash": "a56f49dcc3314564264ef4ec5783408ab9c011c2a53121820a9c9ba5404f1442",
+  "event": "updated",
+  "statusChanged": true,
+  "dueChanged": false
 }
