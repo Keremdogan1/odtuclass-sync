@@ -6520,6 +6520,23 @@
       "reason": "Gemini (gemini-3-flash-preview): The document is a make-up lab schedule listing student IDs and time slots, which is an administrative document and not an assignment or lecture slides.",
       "seenAt": "2026-12-25T15:38:17.879Z",
       "updatedAt": "2026-12-25T15:38:17.879Z"
+    },
+    "resource:4849:131420": {
+      "id": "resource:4849:131420",
+      "type": "resource",
+      "courseId": 4849,
+      "courseName": "[PHYS 105 ALL SECTIONS] General Physics I",
+      "moduleId": 131420,
+      "name": "106-20261-MT2-A+B-averages",
+      "filename": "106-20261-MT2-A+B-averages.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=131420",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-3-flash-preview): The document contains statistical data and averages for a midterm exam (MT2), which is an administrative report rather than an assignment or lecture slides.",
+      "seenAt": "2026-12-27T15:02:44.977Z",
+      "updatedAt": "2026-12-27T15:02:44.977Z"
     }
   }
 }

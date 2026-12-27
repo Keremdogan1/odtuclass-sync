@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T04:15:13.783Z",
+  "updatedAt": "2026-12-27T15:05:39.003Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -1445,6 +1445,13 @@
       "filename": "PHYS Labs Make-Up Schedule 28-30 December 2026.pdf",
       "reason": "Gemini (gemini-flash-latest): This is an administrative make-up lab schedule listing student IDs and session times, not lecture slides or an assignment.",
       "evaluatedAt": "2026-12-25T15:42:27.346Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=131420": {
+      "courseCode": "PHYS105",
+      "title": "106-20261-MT2-A+B-averages",
+      "filename": "106-20261-MT2-A+B-averages.pdf",
+      "reason": "Gemini (gemini-3-flash-preview): The document contains statistical data and averages for midterm exam questions (MT2), which classifies it as an administrative or informational document rather than an assignment or lecture slides.",
+      "evaluatedAt": "2026-12-27T15:05:36.778Z"
     }
   }
 }
