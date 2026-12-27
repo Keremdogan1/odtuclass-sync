@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T15:05:39.003Z",
+  "updatedAt": "2026-12-27T20:26:42.300Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -1452,6 +1452,13 @@
       "filename": "106-20261-MT2-A+B-averages.pdf",
       "reason": "Gemini (gemini-3-flash-preview): The document contains statistical data and averages for midterm exam questions (MT2), which classifies it as an administrative or informational document rather than an assignment or lecture slides.",
       "evaluatedAt": "2026-12-27T15:05:36.778Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=131751": {
+      "courseCode": "PHYS105",
+      "title": "105-20261-FIN-exam places-ID sorted",
+      "filename": "105-20261-FIN-exam places-ID sorted.pdf",
+      "reason": "Gemini (gemini-flash-latest): Administrative document listing exam room allocations and seating places by student ID.",
+      "evaluatedAt": "2026-12-27T20:26:39.608Z"
     }
   }
 }

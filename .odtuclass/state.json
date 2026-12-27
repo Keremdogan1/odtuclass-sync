@@ -6537,6 +6537,23 @@
       "reason": "Gemini (gemini-3-flash-preview): The document contains statistical data and averages for a midterm exam (MT2), which is an administrative report rather than an assignment or lecture slides.",
       "seenAt": "2026-12-27T15:02:44.977Z",
       "updatedAt": "2026-12-27T15:02:44.977Z"
+    },
+    "resource:4849:131751": {
+      "id": "resource:4849:131751",
+      "type": "resource",
+      "courseId": 4849,
+      "courseName": "[PHYS 105 ALL SECTIONS] General Physics I",
+      "moduleId": 131751,
+      "name": "105-20261-FIN-exam places-ID sorted",
+      "filename": "105-20261-FIN-exam places-ID sorted.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=131751",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-flash-latest): This is an administrative document listing student exam room assignments.",
+      "seenAt": "2026-12-27T20:22:48.299Z",
+      "updatedAt": "2026-12-27T20:22:48.299Z"
     }
   }
 }
