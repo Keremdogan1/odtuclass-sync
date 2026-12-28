@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T04:43:24.474Z",
+  "updatedAt": "2026-12-28T18:35:10.518Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -1459,6 +1459,18 @@
       "filename": "105-20261-FIN-exam places-ID sorted.pdf",
       "reason": "Gemini (gemini-flash-latest): Administrative document listing exam room allocations and seating places by student ID.",
       "evaluatedAt": "2026-12-27T20:26:39.608Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/pluginfile.php/315532/mod_folder/content/0/Python/Lab11_Trees_student.ipynb?forcedownload=1": {
+      "title": "Lab11_Trees_student.ipynb",
+      "reason": "Not a PDF or convertible Office document",
+      "evaluatedAt": "2026-12-28T18:34:56.172Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=132556": {
+      "courseCode": "ENG101",
+      "title": "20261 ENG 101 Final Exam List of Students",
+      "filename": "20261 ENG 101 Final Exam List of Students.pdf",
+      "reason": "Gemini (gemini-3-flash-preview): The document is an administrative list of students assigned to groups for a final exam, which does not contain educational content or student assignments.",
+      "evaluatedAt": "2026-12-28T18:35:10.518Z"
     }
   }
 }

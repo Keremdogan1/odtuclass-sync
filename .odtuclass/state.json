@@ -4005,6 +4005,24 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-25T15:42:48.102Z"
+    },
+    "announcement:5129:forum-9593": {
+      "id": "announcement:5129:forum-9593",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-9593",
+      "moduleType": "forum",
+      "title": "Lab Exam 3 (Retake) Scores",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=9593",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-28T18:35:31.166Z"
     }
   },
   "sections": {
@@ -6554,6 +6572,23 @@
       "reason": "Gemini (gemini-flash-latest): This is an administrative document listing student exam room assignments.",
       "seenAt": "2026-12-27T20:22:48.299Z",
       "updatedAt": "2026-12-27T20:22:48.299Z"
+    },
+    "resource:4833:132556": {
+      "id": "resource:4833:132556",
+      "type": "resource",
+      "courseId": 4833,
+      "courseName": "ENG 101 All Sections",
+      "moduleId": 132556,
+      "name": "20261 ENG 101 Final Exam List of Students",
+      "filename": "20261 ENG 101 Final Exam List of Students.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=132556",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": false,
+      "format": "none",
+      "reason": "Gemini (gemini-3-flash-preview): The document is a list of students assigned to groups for a final exam, which is an administrative document and does not contain educational content or student assignments.",
+      "seenAt": "2026-12-28T18:32:05.594Z",
+      "updatedAt": "2026-12-28T18:32:05.594Z"
     }
   }
 }
