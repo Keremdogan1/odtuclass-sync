@@ -4062,6 +4062,42 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-29T12:13:30.101Z"
+    },
+    "announcement:5129:forum-9845": {
+      "id": "announcement:5129:forum-9845",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-9845",
+      "moduleType": "forum",
+      "title": "A guide on how to use AI",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=9845",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-29T19:52:54.236Z"
+    },
+    "announcement:5083:forum-9831": {
+      "id": "announcement:5083:forum-9831",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "moduleId": "forum-9831",
+      "moduleType": "forum",
+      "title": "Final Exam Eligibility Status",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=9831",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-29T19:52:54.236Z"
     }
   },
   "sections": {

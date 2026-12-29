@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T12:13:14.361Z",
+  "updatedAt": "2026-12-29T19:52:38.616Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -957,6 +957,21 @@
       "filesize": 1483617,
       "reason": "Gemini (gemini-3-flash-preview): The document is a 61-page lecture slide deck for Week 14a, covering course topics like Trees and Programming Paradigms. While it contains a slide with exercises, its primary purpose and format are for teaching/presentation.",
       "syncedAt": "2026-12-29T12:13:07.674Z"
+    },
+    "ENG101/Writing 2 Feedback OdtuClass.pdf": {
+      "id": "slide:ENG101:Writing 2 Feedback OdtuClass.pdf",
+      "courseId": 3533,
+      "courseName": "[ENG 101 Section 119] English for Academic Purposes I",
+      "courseCode": "ENG101",
+      "title": "Writing 2 General Feedback",
+      "filename": "Writing 2 Feedback OdtuClass.pdf",
+      "formattedFilename": "Writing 2 Feedback OdtuClass.pdf",
+      "weekKey": null,
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=133291",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/454521/mod_resource/content/1/Writing%202%20Feedback%20OdtuClass.pptx",
+      "filesize": 1986791,
+      "reason": "Gemini (gemini-3-flash-preview): The document is a slide deck (indicated by page markers 1-25) providing instructional feedback and teaching academic writing principles for a specific course week.",
+      "syncedAt": "2026-12-29T19:52:33.742Z"
     }
   },
   "evaluatedNonSlides": {
