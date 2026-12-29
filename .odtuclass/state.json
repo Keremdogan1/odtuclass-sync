@@ -4023,6 +4023,45 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-28T18:35:31.166Z"
+    },
+    "assignment:5083:pdf-07a6b49f": {
+      "id": "assignment:5083:pdf-07a6b49f",
+      "type": "assignment",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "sectionId": null,
+      "sectionName": null,
+      "sectionNumber": null,
+      "moduleId": "pdf-07a6b49f",
+      "moduleType": "pdf_assignment",
+      "title": "Math119_recitation_2026-1_week 14",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=132990",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "description": "MATH 119 Recitation Problems – Week 14 Fall 2026-2027\nQ1. Calculate the arclength of the curve\n(a) y = x2 from the point A(1, 1) to B(7, 49).\n(b) x2\na2 + y2\nb2 = 1, (a > 0, b > 0). Do not evaluate the integral. (Circumference of an ellipse).\n(c) y = tan−1(x) − x\n4 − x3\n12 , 0 ≤ x ≤ 1.\nQ2. The curve C given by y = cos x, 0 ≤ x ≤ π/2 is rotated about the a) y = −1 line b) x = π line\nto obtain a surface of revolution. In both cases, write down two integrals (one in terms of x and\nother in terms of y) which give the surface area of that surface.\nQ3. (a) Find a polar equation for the curve represented by the given Cartesian equation\n(x2 + y2)2 = 4x2y2.\n(b) Find a Cartesian equation for the curve represented by the given polar equation r = 5 cos ϕ.\nQ4. Sketch the graphs of the following polar equations.\n(a) r = 1 − sin θ\n(b) r = 2 − sin θ (Hint: use part a, expand origin to a circle of radius 1)\n(c) r = 1 + 2 cos 2θ, 0 ≤ θ ≤ π/2\n(d) r = 1 + 2 cos 2θ, 0 ≤ θ ≤ 2π/3\n(e) r = 1 + 2 cos 2θ\n(f) r2 = sin 4θ\n(g) r2 = sin 3θ\n(h) r = 1 + θ, 0 ≤ θ ≤ 6π\n1\n-- 1 of 1 --",
+      "content": "MATH 119 Recitation Problems – Week 14 Fall 2026-2027\nQ1. Calculate the arclength of the curve\n(a) y = x2 from the point A(1, 1) to B(7, 49).\n(b) x2\na2 + y2\nb2 = 1, (a > 0, b > 0). Do not evaluate the integral. (Circumference of an ellipse).\n(c) y = tan−1(x) − x\n4 − x3\n12 , 0 ≤ x ≤ 1.\nQ2. The curve C given by y = cos x, 0 ≤ x ≤ π/2 is rotated about the a) y = −1 line b) x = π line\nto obtain a surface of revolution. In both cases, write down two integrals (one in terms of x and\nother in terms of y) which give the surface area of that surface.\nQ3. (a) Find a polar equation for the curve represented by the given Cartesian equation\n(x2 + y2)2 = 4x2y2.\n(b) Find a Cartesian equation for the curve represented by the given polar equation r = 5 cos ϕ.\nQ4. Sketch the graphs of the following polar equations.\n(a) r = 1 − sin θ\n(b) r = 2 − sin θ (Hint: use part a, expand origin to a circle of radius 1)\n(c) r = 1 + 2 cos 2θ, 0 ≤ θ ≤ π/2\n(d) r = 1 + 2 cos 2θ, 0 ≤ θ ≤ 2π/3\n(e) r = 1 + 2 cos 2θ\n(f) r2 = sin 4θ\n(g) r2 = sin 3θ\n(h) r = 1 + θ, 0 ≤ θ ≤ 6π\n1\n-- 1 of 1 --",
+      "contentHash": "858f5d3a9ef045ad379fed8abe880aadc59d59a2c532d724e53a0ed171617f5a",
+      "event": "created",
+      "seenAt": "2026-12-29T12:00:06.485Z"
+    },
+    "announcement:5083:forum-9736": {
+      "id": "announcement:5083:forum-9736",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "moduleId": "forum-9736",
+      "moduleType": "forum",
+      "title": "Final Exam Content",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=9736",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-29T12:13:30.101Z"
     }
   },
   "sections": {
@@ -6589,6 +6628,23 @@
       "reason": "Gemini (gemini-3-flash-preview): The document is a list of students assigned to groups for a final exam, which is an administrative document and does not contain educational content or student assignments.",
       "seenAt": "2026-12-28T18:32:05.594Z",
       "updatedAt": "2026-12-28T18:32:05.594Z"
+    },
+    "resource:5083:132990": {
+      "id": "resource:5083:132990",
+      "type": "resource",
+      "courseId": 5083,
+      "courseName": "[MATH 119 All Sections] Calculus with Analytic Geometry",
+      "moduleId": 132990,
+      "name": "Math119_recitation_2026-1_week 14",
+      "filename": "Math119_recitation_2026-1_week 14.pdf",
+      "fileurl": "https://odtuclass2026f.metu.edu.tr/mod/resource/view.php?id=132990",
+      "filesize": null,
+      "timemodified": null,
+      "isAssignment": true,
+      "format": "weekly_problems",
+      "reason": "Gemini (gemini-3-flash-preview): The document is a set of recitation problems for Week 14, containing specific mathematical exercises for students to solve.",
+      "seenAt": "2026-12-29T12:00:15.651Z",
+      "updatedAt": "2026-12-29T12:00:15.651Z"
     }
   }
 }

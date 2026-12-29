@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T02:48:43.893Z",
+  "updatedAt": "2026-12-29T12:13:14.361Z",
   "slides": {
     "CENG111/CENG111-2026--Week1a.pdf": {
       "id": "slide:5129:CENG111-2026--Week1a.pdf",
@@ -927,6 +927,36 @@
       "filesize": 882536,
       "reason": "Gemini (gemini-3-flash-preview): The document is explicitly labeled as 'Prelecture' and 'Slides' in the metadata and filename. The content consists of teaching material on data structures (Stacks, Queues, Trees) with slide-style formatting and page counts.",
       "syncedAt": "2026-12-24T08:44:28.997Z"
+    },
+    "CENG111/Ceng111-2026--Week13b.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week13b.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week13b.pdf",
+      "filename": "Ceng111-2026--Week13b.pdf",
+      "formattedFilename": "2026 Week 13b.pdf",
+      "weekKey": "13b",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week13b.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week13b.pdf?forcedownload=1",
+      "filesize": 882536,
+      "reason": "Gemini (gemini-3-flash-preview): The document is a weekly lecture presentation (Week 13b) covering computer science topics like Stacks, Queues, and Trees, formatted as a slide deck with page numbers and teaching content.",
+      "syncedAt": "2026-12-29T12:08:00.838Z"
+    },
+    "CENG111/Ceng111-2026--Week14a-Prelecture.pdf": {
+      "id": "slide:CENG111:Ceng111-2026--Week14a-Prelecture.pdf",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "courseCode": "CENG111",
+      "title": "Ceng111-2026--Week14a-Prelecture.pdf",
+      "filename": "Ceng111-2026--Week14a-Prelecture.pdf",
+      "formattedFilename": "2026 Week 14a Prelecture.pdf",
+      "weekKey": "14a",
+      "url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week14a-Prelecture.pdf?forcedownload=1",
+      "finalUrl": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/Ceng111-2026--Week14a-Prelecture.pdf?forcedownload=1",
+      "filesize": 1483617,
+      "reason": "Gemini (gemini-3-flash-preview): The document is a 61-page lecture slide deck for Week 14a, covering course topics like Trees and Programming Paradigms. While it contains a slide with exercises, its primary purpose and format are for teaching/presentation.",
+      "syncedAt": "2026-12-29T12:13:07.674Z"
     }
   },
   "evaluatedNonSlides": {
@@ -1471,6 +1501,11 @@
       "filename": "20261 ENG 101 Final Exam List of Students.pdf",
       "reason": "Gemini (gemini-3-flash-preview): The document is an administrative list of students assigned to groups for a final exam, which does not contain educational content or student assignments.",
       "evaluatedAt": "2026-12-28T18:35:10.518Z"
+    },
+    "https://odtuclass2026f.metu.edu.tr/pluginfile.php/235374/mod_folder/content/0/CENG111-2026--Week14b%20--%20New%20Years%20Day.txt?forcedownload=1": {
+      "title": "CENG111-2026--Week14b -- New Years Day.txt",
+      "reason": "Not a PDF or convertible Office document",
+      "evaluatedAt": "2026-12-29T12:13:08.305Z"
     }
   }
 }
