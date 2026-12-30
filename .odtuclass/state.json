@@ -4098,6 +4098,24 @@
       "closeAt": null,
       "status": "todo",
       "seenAt": "2026-12-29T19:52:54.236Z"
+    },
+    "announcement:5129:forum-9952": {
+      "id": "announcement:5129:forum-9952",
+      "type": "assignment",
+      "source": "announcement",
+      "isTask": false,
+      "notificationCategory": "announcement",
+      "courseId": 5129,
+      "courseName": "[CENG 111 ALL Secitons] Introduction to Computer Eng. Concepts",
+      "moduleId": "forum-9952",
+      "moduleType": "forum",
+      "title": "No Lecture Tomorrow",
+      "url": "https://odtuclass2026f.metu.edu.tr/mod/forum/discuss.php?d=9952",
+      "openAt": null,
+      "dueAt": null,
+      "closeAt": null,
+      "status": "todo",
+      "seenAt": "2026-12-30T11:35:50.992Z"
     }
   },
   "sections": {
